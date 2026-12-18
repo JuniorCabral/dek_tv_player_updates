@@ -6,8 +6,8 @@
     "requires_user_confirm_install":  true,
     "file_name":  "dektv-player-firetv.apk",
     "install_hint":  "No Fire TV confirme Instalar.",
-    "version_name":  "1.0.185",
-    "version_code":  186,
+    "version_name":  "1.0.188",
+    "version_code":  189,
     "min_supported_version_code":  35,
-    "changelog":  "1.0.185 — VOD escolhe a fonte com mais vagas. Desktop: F11 tela cheia sem borda. Download OTA via dektv.de (evita falha TLS no CDN do GitHub)."
+    "changelog":  "1.0.188 — OTA via dektv.de (evita handshake TLS no CDN GitHub) + retry no download; corrige veu Abrindo canal grudado apos recover; nao cobre video ao vivo com overlay de abertura."
 }

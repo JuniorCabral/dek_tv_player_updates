@@ -6,8 +6,8 @@
     "requires_user_confirm_install":  true,
     "file_name":  "dektv-player-windows.exe",
     "install_hint":  "Baixe e execute o instalador.",
-    "version_name":  "1.0.186",
-    "version_code":  187,
+    "version_name":  "1.0.188",
+    "version_code":  189,
     "min_supported_version_code":  35,
-    "changelog":  "1.0.186 — Windows: OTA via espelho dektv.de + retry se handshake TLS no CDN GitHub falhar."
+    "changelog":  "1.0.188 — OTA via dektv.de (evita handshake TLS no CDN GitHub) + retry no download; corrige veu Abrindo canal grudado apos recover; nao cobre video ao vivo com overlay de abertura."
 }
