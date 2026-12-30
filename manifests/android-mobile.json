@@ -1,13 +1,13 @@
 {
-    "mandatory":  false,
-    "platform":  "mobile",
-    "package":  "com.dektv.mobile",
-    "download_url":  "https://dektv.de/download/dektv-player-mobile.apk",
-    "requires_user_confirm_install":  true,
-    "file_name":  "dektv-player-mobile.apk",
-    "install_hint":  "Confirme Instalar.",
-    "version_name":  "1.0.188",
-    "version_code":  189,
-    "min_supported_version_code":  35,
-    "changelog":  "1.0.188 — OTA via dektv.de (evita handshake TLS no CDN GitHub) + retry no download; corrige veu Abrindo canal grudado apos recover; nao cobre video ao vivo com overlay de abertura."
+  "mandatory": false,
+  "platform": "mobile",
+  "package": "com.dektv.mobile",
+  "download_url": "https://dektv.de/download/dektv-player-mobile.apk",
+  "requires_user_confirm_install": true,
+  "file_name": "dektv-player-mobile.apk",
+  "install_hint": "Confirme Instalar.",
+  "version_name": "1.0.191",
+  "version_code": 192,
+  "min_supported_version_code": 35,
+  "changelog": "1.0.191 — Login persistente, busca instantânea e diagnósticos detalhados de reprodução."
 }
